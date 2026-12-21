@@ -1,0 +1,6 @@
+{
+  "name": "SHAMILA AI",
+  "description": "Personal voice-controlled Android AI assistant supporting Urdu, Roman Urdu, and English with encrypted local API key management, permissions dashboard, device controls, and messaging preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
